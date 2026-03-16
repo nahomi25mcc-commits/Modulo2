@@ -1,0 +1,23 @@
+/* Para que la tabla no deforme la pagina si es muy grande */
+.contenedor-tabla {
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+    margin-bottom: 20px;
+}
+
+/* Ajustes para el banner principal */
+.banner-principal {
+    height: 300px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* Espaciados para que se vea prolijo */
+.caja-contacto {
+    padding: 40px;
+    background-color: #f4f4f4;
+    border-radius: 10px;
+}
+
+/* Un errorcito: no le puse transicion a los botones */

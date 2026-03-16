@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mundial 2026 - Inicio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/open-iconic/1.1.1/font/css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <a class="navbar-brand" href="#">Mundial HN</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav mr-auto">
+                <li class="nav-item active"><a class="nav-link" href="index.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div style="margin-top: 56px;">
+        <img src="https://via.placeholder.com/1200x300?text=Promocion+Mundial+2026" class="banner-principal" alt="Banner">
+    </div>
+
+    <div class="container mt-4">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item active" aria-current="page">Inicio</li>
+            </ol>
+        </nav>
+
+        <h2 class="text-center mb-4">Productos Oficiales</h2>
+
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="https://via.placeholder.com/300x200?text=Balon" class="card-img-top" alt="Articulo">
+                    <div class="card-body">
+                        <h5 class="card-title">Balon de Oro</h5>
+                        <p class="card-text">Balon profesional con tecnologia de rastreo.</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-block btn-info">Ver detalle</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="https://via.placeholder.com/300x200?text=Entrada" class="card-img-top" alt="Articulo">
+                    <div class="card-body">
+                        <h5 class="card-title">Entrada Estadio</h5>
+                        <p class="card-text">Acceso VIP para los partidos en Tegucigalpa.</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-block btn-info">Reservar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h3>Inventario Disponible</h3>
+        <div class="contenedor-tabla">
+            <table class="table table-striped table-bordered">
+                <thead class="thead-dark">
+                    <tr>
+                        <th>Estado</th>
+                        <th>Producto</th>
+                        <th>Precio</th>
+                        <th>Accion</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="oi oi-circle-check text-success"></span></td>
+                        <td>Balon Oficial FIFA</td>
+                        <td>$120.00</td>
+                        <td><button class="btn btn-sm btn-warning"><span class="oi oi-cart"></span></button></td>
+                    </tr>
+                    <tr>
+                        <td><span class="oi oi-circle-x text-danger"></span></td>
+                        <td>Camisa Limitada</td>
+                        <td>$85.00</td>
+                        <td><button class="btn btn-sm btn-secondary" disabled><span class="oi oi-lock-locked"></span></button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
